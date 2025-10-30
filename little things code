@@ -1,0 +1,81 @@
+#include <LiquidCrystal_12C.h>
+
+LiquidCrystal_I2C LCD(ox27, 16, 2);
+void setup()
+{
+  LCD.init();
+  LCD.backlight():
+}
+
+void loop()
+{
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("The dimples in your back");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("at the bottom of");
+  delay(1200)
+  
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("your spine");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("But i'll love them endlessly");
+  delay(1200)
+  
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("I won't let these");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("little things");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("slip out of my");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("Mouth");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("But if i do, it's you, oh");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("it's you");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("They add up to");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("I'm in love with you");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("and all these");
+  delay(1200)
+    
+  ; LCD.clear();
+  LCD.setCursor(3,0);
+  LCD.print("Little things");
+  delay(1200)
+; {
